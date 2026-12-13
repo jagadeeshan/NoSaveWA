@@ -14,3 +14,29 @@ Thumbs.db
 
 .vercel
 .env*
+
+# Temporary build output, database dumps and backup recovery files
+**/_temp_build_*/
+**/db-dumps/
+**/database-dumps/
+**/backups/database/
+*.dump
+*.dump.gz
+*.dump.age
+*.dmp
+*.bak
+*.bacpac
+*.mdf
+*.ldf
+*.sql.gz
+*.backup.sql
+*.dump.sql
+*.pgdump
+*.dev.db
+*.local.db
+*.sqlite-wal
+*.sqlite-shm
+*.db-wal
+*.db-shm
+*.tar.age
+*.agekey
